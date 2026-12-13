@@ -1,0 +1,20 @@
+let tasks = [];
+
+tasks.push("Complete JavaScript");
+tasks.push("Practice coding");
+tasks.push("Upload project on GitHub");
+
+console.log("My To-Do List:");
+
+for (let i = 0; i < tasks.length; i++) {
+    console.log((i + 1) + ". " + tasks[i]);
+}
+
+// Mark first task as completed
+tasks[0] = tasks[0] + " - Completed";
+
+console.log("\nUpdated To-Do List:");
+
+for (let i = 0; i < tasks.length; i++) {
+    console.log((i + 1) + ". " + tasks[i]);
+}

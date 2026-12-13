@@ -1,0 +1,16 @@
+let studentName = "Jagannath";
+const collegeName = "Indus University";
+let age = 19;
+let isStudent = true;
+let marks = 67;
+console.log("Student Name:", studentName);
+console.log("College Name:", collegeName);
+console.log("Age:", age);
+console.log("Is Student:", isStudent);
+console.log("Marks:", marks);
+let a = 20;
+let b = 10;
+console.log("Addition:", a + b);
+console.log("Subtraction:", a - b);
+console.log("Multiplication:", a * b);
+console.log("Division:", a / b);
